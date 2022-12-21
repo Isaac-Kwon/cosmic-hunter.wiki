@@ -1,0 +1,1 @@
+Cosmic Hunter (CAEN SP5620CH)
